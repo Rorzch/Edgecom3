@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SeguridadTech - Cámaras, Radiocomunicación y Ciberseguridad</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>SeguridadTech</h1>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#productos">Productos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="inicio">
+        <h2>Bienvenido a SeguridadTech</h2>
+        <p>Especialistas en comercialización de cámaras de seguridad, radiocomunicación y tecnologías avanzadas de ciberseguridad. Protege tu negocio con soluciones innovadoras.</p>
+        <img src="https://via.placeholder.com/800x400?text=Imagen+de+Seguridad" alt="Imagen de seguridad" style="width:100%; max-width:800px;">
+    </section>
+
+    <section id="servicios">
+        <h2>Nuestros Servicios</h2>
+        <div class="servicio">
+            <h3>Cámaras de Seguridad</h3>
+            <p>Instalación y venta de sistemas de videovigilancia de alta resolución para hogares y empresas.</p>
+        </div>
+        <div class="servicio">
+            <h3>Radiocomunicación</h3>
+            <p>Equipos de radiofrecuencia para comunicación segura en entornos industriales y de emergencia.</p>
+        </div>
+        <div class="servicio">
+            <h3>Ciberseguridad</h3>
+            <p>Soluciones integrales contra amenazas digitales, incluyendo firewalls, antivirus y auditorías.</p>
+        </div>
+    </section>
+
+    <section id="productos">
+        <h2>Productos Destacados</h2>
+        <div class="producto">
+            <img src="https://via.placeholder.com/300x200?text=Camara+HD" alt="Cámara HD">
+            <h3>Cámara de Seguridad HD</h3>
+            <p>$199.99 - Visión nocturna y detección de movimiento.</p>
+        </div>
+        <div class="producto">
+            <img src="https://via.placeholder.com/300x200?text=Radio+Comunicador" alt="Radio Comunicador">
+            <h3>Radio Comunicador Profesional</h3>
+            <p>$149.99 - Alcance de hasta 10 km.</p>
+        </div>
+        <div class="producto">
+            <img src="https://via.placeholder.com/300x200?text=Firewall+Avanzado" alt="Firewall">
+            <h3>Firewall de Ciberseguridad</h3>
+            <p>$299.99 - Protección contra ciberataques.</p>
+        </div>
+    </section>
+
+    <section id="contacto">
+        <h2>Contáctanos</h2>
+        <form id="contact-form">
+            <label for="name">Nombre:</label>
+            <input type="text" id="name" required>
+            <label for="email">Email:</label>
+            <input type="email" id="email" required>
+            <label for="message">Mensaje:</label>
+            <textarea id="message" required></textarea>
+            <button type="submit">Enviar</button>
+        </form>
+        <p>Visítanos en: <a href="https://maps.app.goo.gl/8Afh3kgf3Gk3fX9t7" target="_blank">Nuestra Ubicación en Google Maps</a></p>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.835434509374!2d-122.419415484681!3d37.774929279759!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80858064c6b3a0b%3A0x4a501367f076adff!2sSan%20Francisco%2C%20CA!5e0!3m2!1sen!2sus!4v1600000000000!5m2!1sen!2sus" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+    </section>
+
+    <footer>
+        <p>&copy; 2023 SeguridadTech. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
